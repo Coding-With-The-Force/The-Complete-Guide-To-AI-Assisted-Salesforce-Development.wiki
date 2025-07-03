@@ -5,10 +5,10 @@ In this wiki we will go over everything you need to know to both setup the Curso
 
 **_Table of Contents:_**   
 
-1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-Code-Rules/wiki" target="_blank">How to install the Cursor IDE and all Salesforce Plugins</a>   
+1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-IDE-Setup-Guide/wiki/01)-How-to-install-the-Cursor-IDE-and-all-Salesforce-Plugins" target="_blank">How to install the Cursor IDE and all Salesforce Plugins</a>   
 
-2) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-Code-Rules/wiki" target="_blank">How to setup the Salesforce DX MCP Server for faster development</a>   
+2) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-IDE-Setup-Guide/wiki/02)-How-to-setup-the-Salesforce-DX-MCP-Server-for-faster-development" target="_blank">How to setup the Salesforce DX MCP Server for faster development</a>   
 
-3) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-Code-Rules/wiki" target="_blank">How to setup and effectively prompt Cursor's AI Agents</a>   
+3) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-IDE-Setup-Guide/wiki/03)-How-to-setup-and-effectively-prompt-Cursor's-AI-Agents" target="_blank">How to setup and effectively prompt Cursor's AI Agents</a>   
 
-4) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-Code-Rules/wiki" target="_blank">Techniques to help refine AI agent output</a>
+4) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-AI-IDE-Setup-Guide/wiki/04)-Techniques-to-help-refine-AI-agent-output" target="_blank">Techniques to help refine AI agent output</a>

@@ -1,3 +1,8 @@
+### What is an MCP Server?   
+
+
+---
+
 ### Setting up the Salesforce DX MCP Server  
 
 **_MCP Configuration File JSON_**   

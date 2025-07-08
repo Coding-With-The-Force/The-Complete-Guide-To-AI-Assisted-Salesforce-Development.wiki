@@ -1,4 +1,4 @@
-### The Guide to Setting up the Cursor IDE and Claude for Salesforce Development
+### The Complete Guide to Setting up the Cursor IDE and Claude for Salesforce Development
 
 ***
 

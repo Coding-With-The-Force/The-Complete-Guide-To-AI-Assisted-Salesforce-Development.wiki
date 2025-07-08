@@ -13,4 +13,4 @@ In this wiki we will go over everything you need to know to both setup the Curso
 
 4) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/04)-Techniques-to-help-refine-AI-agent-output" target="_blank">Techniques to help refine AI agent output</a>
 
-5) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/05)-How-to-Create-Claude-Slash-Commands" target="_blank">How to create slash commands for Claude</a>
+5) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/05)-How-to-create-slash-commands-for-Claude" target="_blank">How to create slash commands for Claude</a>

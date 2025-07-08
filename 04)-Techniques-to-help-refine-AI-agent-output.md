@@ -14,7 +14,7 @@ This is the single greatest trick I found online. Ask the agent to ask you quest
 
 ### Setting up MCP Servers
 
-We talked about how to setup the Salesforce MCP server in great detail [here](https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/02)-How-to-setup-the-Salesforce-DX-MCP-Server-for-faster-development), but this is useful for any tool/platform you may want to integrate to grant your AI greater context. Check out other MCP Servers (like JIRA, Asana, etc) and use them to refine your context even more. This makes an enormous difference in your output.
+We talked about how to setup the Salesforce MCP server in great detail <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/02)-How-to-setup-the-Salesforce-DX-MCP-Server-for-faster-development" target="_blank">here</a> , but this is useful for any tool/platform you may want to integrate to grant your AI greater context. Check out other MCP Servers (like JIRA, Asana, etc) and use them to refine your context even more. This makes an enormous difference in your output.
 
 ---
 

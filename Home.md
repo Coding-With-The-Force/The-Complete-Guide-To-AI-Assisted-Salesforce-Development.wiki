@@ -5,7 +5,7 @@ In this wiki we will go over everything you need to know to both setup the Curso
 
 **_Table of Contents:_**   
 
-1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/01)-How-to-Install-and-Setup-the-Cursor-IDE-and-all-Salesforce-Plugins" target="_blank">How to install and Setup the Cursor IDE for Salesforce Development</a>   
+1) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/01)-How-to-Install-and-Setup-the-Cursor-IDE-for-Salesforce-Development" target="_blank">How to install and Setup the Cursor IDE for Salesforce Development</a>   
 
 2) <a href="https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/wiki/02)-How-to-setup-the-Salesforce-DX-MCP-Server-for-faster-development" target="_blank">How to setup the Salesforce DX MCP Server for faster development</a>   
 

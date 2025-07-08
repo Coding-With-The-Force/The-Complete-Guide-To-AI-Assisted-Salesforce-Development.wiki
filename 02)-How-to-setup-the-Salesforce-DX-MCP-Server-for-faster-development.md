@@ -8,7 +8,7 @@ If you want way more info on the ins and outs of MCP, you can get way more infor
 
 ---
 
-### Setting up the Salesforce DX MCP Server 
+### Setting up the Salesforce DX MCP Server in Cursor
 
 To setup the [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) with Cursor you just need to do the following:   
 
@@ -36,5 +36,5 @@ To setup the [Salesforce DX MCP Server](https://github.com/salesforcecli/mcp) wi
 
 ![MCP JSON URL](https://github.com/Coding-With-The-Force/Salesforce-Cursor-IDE-Claude-AI-Setup-Guide/blob/main/wiki-images/mcpJSON.JPG)
 
-
+---
 

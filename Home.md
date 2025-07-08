@@ -1,4 +1,10 @@
-### The Guide to Setting up the Cursor IDE for Salesforce Development
+### The Guide to Setting up the Cursor IDE and Claude for Salesforce Development
+
+***
+
+_**WARNING:**_ Prior to doing ANYTHING in this wiki, be aware, the pricing model for ALL of these tools are deceptive. Anything but the highest paid plan (typically $100-$200+) will result in you running out of prompts lightning quick (less than a few hours most likely) and will require you to pay per request which gets expensive fast. If you are creating simple apps for extremely simple systems, or random simplistic browser plugins, your prompts may last much longer, but in an enterprise system where you need a ton of context with each agent transaction you will run out of tokens quick.   
+
+***
 
 In this wiki we will go over everything you need to know to both setup the Cursor IDE for development in the Salesforce ecosystem, as well as how to prep your project to be able to prompt AI Cursor agents to create high quality code for your Salesforce org.   
 

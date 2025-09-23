@@ -1,10 +1,10 @@
-### What is a Claude slash command and why use it?
+### What is a slash command and why use it?
 
-Claude slash commands are a great way to containerize and easily call prompts that you might frequently use. For example, a detailed prompt on how to write apex test classes in your org. You might wanna write a bucket load of those. Why constantly make a gigantic prompt over and over again to tell Claude how to properly write a test class to your orgs specifications when you can just call a slash command, pass that slash command the name of the apex class you want a test class written for, and be done in a few seconds instead?
+Slash commands are a great way to containerize and easily call prompts that you might frequently use. For example, a detailed prompt on how to write apex test classes in your org. You might wanna write a bucket load of those. Why constantly make a gigantic prompt over and over again to tell your LLM how to properly write a test class to your orgs specifications when you can just call a slash command, pass that slash command the name of the apex class you want a test class written for, and be done in a few seconds instead?
 
 ---
 
-### Prep work for using Claude slash commands   
+### Prep work for using slash commands   
 
 These slash commands (at least the ones I'm outlining below) ONLY work for Claude, so make sure your Cursor agent is actually using a Claude model. You can check out the image below to see where you need to click to change the model you are using.
 
